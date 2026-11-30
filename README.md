@@ -1,5 +1,8 @@
 #Amazon DMS Sample Database for Oracle: version 1.0
 
+> **Source:** These scripts are copied from the AWS samples repository:
+> [aws-samples/aws-database-migration-samples – oracle/sampledb/v1](https://github.com/aws-samples/aws-database-migration-samples/tree/master/oracle/sampledb/v1)
+
 Scripts in this repository can be used to generate an Oracle database suitable for testing and exercising
 the AWS Database Migration Service (DMS) and the AWS Schema Conversion Tool (SCT)
 
