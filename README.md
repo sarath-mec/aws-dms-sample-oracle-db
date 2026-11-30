@@ -1,4 +1,4 @@
-#Amazon DMS Sample Database for Oracle: version 1.0
+# Amazon DMS Sample Database for Oracle: version 1.0
 
 > **Source:** These scripts are copied from the AWS samples repository:
 > [aws-samples/aws-database-migration-samples – oracle/sampledb/v1](https://github.com/aws-samples/aws-database-migration-samples/tree/master/oracle/sampledb/v1)
